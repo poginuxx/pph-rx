@@ -1,6 +1,6 @@
 # PPH Outpatient Rx
 
-Pangasinan Provincial Hospital Prescription and Follow-up Scheduler, personalized for Francis Gerald Lopez, MD.
+Pangasinan Provincial Hospital Prescription and Follow-up Scheduler.
 
 Open [the app](https://poginuxx.github.io/pph-rx/) or download `PPH_Prescription_Followup.html` and open it in a browser for offline use.
 
